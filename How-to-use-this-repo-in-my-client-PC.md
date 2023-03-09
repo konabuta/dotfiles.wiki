@@ -1,3 +1,10 @@
+## What to manage
+- fish
+- nvim
+- tmux
+- git
+
+## Installation steps
 1. Create directory `dotfiles` under my home directory.
 ```shell
 cd ~
