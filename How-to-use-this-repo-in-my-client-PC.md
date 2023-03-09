@@ -23,3 +23,8 @@ rm ~/.config/nvim/init.lua
 cd ~
 ln -s ~/dotfiles/.config/nvim/init.lua ~/.config/nvim/init.lua
 ```
+
+
+
+## Reference
+- https://qiita.com/yutkat/items/c6c7584d9795799ee164
