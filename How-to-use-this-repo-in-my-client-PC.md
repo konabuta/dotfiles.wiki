@@ -1,0 +1,18 @@
+1. Create directory `dotfiles` under my home directory.
+```shell
+cd ~
+mkdir dotfiles
+cd dotfiles
+gti init
+```
+
+2. Create symbolic link
+If I have a (original) file `~/.config/nvim/init.lua`, copy this file under `~/dotfiles/`, delete this original file, and create symbolic link like the following command.
+
+```shell
+cd ~
+cp ~/.config/nvim/init.lua` ~/dotfiles/.config/nvim/init.lua
+rm ~/.config/nvim/init.lua
+cd ~
+ln -s ~/dotfiles/.config/nvim/init.lua ~/.config/nvim/init.lua
+```
