@@ -29,3 +29,4 @@ ln -s ~/dotfiles/.config/nvim/init.lua ~/.config/nvim/init.lua
 ## Reference
 - https://qiita.com/yutkat/items/c6c7584d9795799ee164
 - https://qiita.com/ganyariya/items/d9adffc6535dfca6784b
+- https://www.atlassian.com/git/tutorials/dotfiles
