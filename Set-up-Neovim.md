@@ -28,3 +28,23 @@
 ### 0.4 Git
 - The config folder is a git repository.
 - `.gitignore` lists `nvim-pack-lock.json`
+
+
+## 1. Foundation
+### 1.1 Layout
+
+- `~/.config/nvim`: the config root folder
+  - `init.lua`: enables `vim.loader` for fastter startup, then requires theses files directly, in order:
+  1. `utils`, assigned to the global `Config`
+  2. `config.options`, `.keymaps`, `.autocmds`, `.commands`, `.workarounds`
+  3. plugins
+- `lua`: my config lives here
+  - `utils`: shared helpers
+    - `init.lua`: returns a table or helper modules, empty for now. Later steps add modules like `utils/editor.lua`, exposed as `editor`.
+  - `config/`: plain Neovim settings, one file per name above
+  - `plugins/`
+    - `init.lua`: will install every plugin in one `vim.pack.add` call, then require each group file.
+    - Each plugin group gets its own file next to it later (e.g., `ui.lua`), which configures its plugins with `require("<plugin>").setup({ ... })`.
+    - `keymaps.lua`: every keymap that uses a plugin, required last so all plugins are set up first. Group files hold no keymaps.
+  - Lua files are indenteded with tabs, formatted by stylua with its defaults.
+
