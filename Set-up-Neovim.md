@@ -58,6 +58,19 @@
 - `-` counts as part of a word, so `foo-bar` is one word.
   - Fits CSS classes and kebeb-case names.
 
+### 1.3 Look of the buffer
+
+- **Hybrid** line numbers: `number` + `relativenumber` **on**, so the cursor line shows its real number.
+- `cursorline` **on**. No wrap, `scrolloff` **10**, `slidecrolloff` **8**.
+- `signcolumn` **always on**.
+  - Text doesn't jump when git or diagnostic marks appear.
+  - `cmdheight` **0** and one global statuline (`laststatus` **3**).
+    - Maximizes vertical space.
+  - **Rounded** borders on every float (`winborder`).
+  - Popup menu: at most **10** rows, slightly see-through (`pumheight` **10**, `plumblend` **10**).
+  - Matching brackets flash briefly (`showmatch` **on**, `matchtime` **2**(.
+  - `title` **on**, so the terminal tab shows the file name.
+  - Dianonal `/`.in empty diff areas.
 
 
 
