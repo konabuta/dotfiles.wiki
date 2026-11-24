@@ -87,7 +87,32 @@
 - Folds com from **Treesitter** with `foldlevel` **99**.
   - Everything starts unfolded, and folds can still be closed by syntax.
 
+#### Settings
 
+`options.lua` controls where new windows open and how folds are computed.
 
+| Option | Value | Effect |
+| --- | --- | --- |
+| `splitbelow` | `true` | Opens new horizontal splits below the current window. |
+| `splitright` | `true` | Opens new vertical splits to the right of the current window. |
+| `foldmethod` | `expr` | Uses `foldexpr` to compute fold levels. |
+| `foldexpr` | `v:lua.vim.treesitter.foldexpr()` | Uses Tree-sitter syntax to find foldable blocks in files with a parser and fold queries. |
+| `foldlevel` | `99` | Starts with ordinary folds expanded so the file is visible when opened. |
 
+#### Tutorial
 
+Open the Lua autocommand configuration in read-only mode from fish.
+
+```fish
+nvim -R ~/.config/nvim/lua/config/autocmds.lua
+```
+
+Use Normal mode for the key sequences below. Press Enter after each command starting with `:`.
+
+1. Press `Space` → `s` → `s`. The new window opens below. Press `Space` → `k` to move up, then `Space` → `j` to move down. Run `:only` to return to one window.
+2. Press `Space` → `s` → `v`. The new window opens to the right. Press `Space` → `h` to move left, then `Space` → `l` to move right. Run `:only` again.
+3. Search for the autocommand with `/nvim_create_autocmd`. The Lua block should already be expanded. Press `zc` on its first line to collapse it to one line, then press `zo` to expand it again.
+4. Run `:set splitbelow? splitright? foldmethod? foldexpr? foldlevel?`. Expect `splitbelow`, `splitright`, `foldmethod=expr`, `foldexpr=v:lua.vim.treesitter.foldexpr()`, and `foldlevel=99`.
+5. Run `:q` to exit.
+
+If `zc` reports that there is no fold, run `:set filetype?` and check that it shows `filetype=lua`. Then check that `:echo foldlevel(line('.'))` returns a positive number on the autocommand's first line.
