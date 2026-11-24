@@ -73,5 +73,17 @@
   - Dianonal `/`.in empty diff areas.
 
 
+### 1.4 Search, fles, undo
+- `ignorecase` + `smartcase` **on**: case-insensitive until a capital letter is typed.
+- `path` adds `**`, so `:find` searchs subfolders.
+- `:` completion: `wildmode` is `ongest:full`, `full`. `wildignore` skips `*/node_modules/*`, `*.o`, `*.obj`, `*.pyc`, `*.class`, `*.jar`.
+- `swapfile` and `writeback` **off**. Persistent undo (`undofile` **on**) lives in `~/.cache/nvim/undofir`.
+  - Undo survives closing the file. Swap files only get in the way.
+- Snapper timing: `updatetime` **300**, `timeoutlen` **500**, `ttimeoutlen` **0**.
+  - Faster CursorHold events, and key sequences resolve without lag.
+
+
+
+
 
 
