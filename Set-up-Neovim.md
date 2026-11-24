@@ -87,16 +87,3 @@
 - Folds com from **Treesitter** with `foldlevel` **99**.
   - Everything starts unfolded, and folds can still be closed by syntax.
 
-#### Settings
-
-`options.lua` controls where new windows open and how folds are computed.
-
-| Option | Value | Effect |
-| --- | --- | --- |
-| `splitbelow` | `true` | Opens new horizontal splits below the current window. |
-| `splitright` | `true` | Opens new vertical splits to the right of the current window. |
-| `foldmethod` | `expr` | Uses `foldexpr` to compute fold levels. |
-| `foldexpr` | `v:lua.vim.treesitter.foldexpr()` | Uses Tree-sitter syntax to find foldable blocks in files with a parser and fold queries. |
-| `foldlevel` | `99` | Starts with ordinary folds expanded so the file is visible when opened. |
-
-[Neovim Splits and Folds Tutorial](https://github.com/konabuta/dotfiles/wiki/Neovim-Splits-and-Folds-Tutorial)
