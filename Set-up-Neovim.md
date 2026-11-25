@@ -101,3 +101,19 @@
 ### 1.7 Autocmds
 - Yanked text flashes briefly.
 - Only the active window shows the cursorline.
+
+
+### 1.8 Core Keymaps
+| Keys | Action | Notes |
+| --- | --- | --- |
+| `x` | Deletes without copying | |
+| `<leader>d` / `<leader>c` / `<leader>p` | Delete, change, and paste without touching the yank register | The yanked text stays safe while editing around it. |
+| `dw` | Deletes the word backwards without copying | |
+| `+` / `-` | Increment and decrement numbers | |
+| `<C-a>` | Selects all | |
+| `te` | Opens a new tab | |
+| `Tab` / `Shift-Tab` | Cycle tabs | |
+| `ss` / `sv` | Split | Short, home-row window control. |
+| `sh` / `sj` / `sk` / `sl` | Move between windows | Short, home-row window control. |
+| `<C-m>` | Jumps forward in the jump list | |
+| `<leader>o` / `<leader>O` | Open a line below or above without continuing a comment (`o<Esc>^Da`) | |
