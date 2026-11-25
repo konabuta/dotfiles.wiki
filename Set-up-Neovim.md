@@ -98,6 +98,6 @@
     - With 'cmdheight` 0 the command line needs somewhere to appear, and near the top is where the eyes already are.
 
 
-
-
-
+### 1.7 Autocmds
+- Yanked text flashes briefly.
+- Only the active window shows the cursorline.
