@@ -2,6 +2,8 @@ Welcome to the dotfiles wiki!
 
 ## Neovim の日本語チュートリアル
 
+[練習用フォルダで試す](https://github.com/konabuta/dotfiles/wiki/練習用フォルダで試す)
+
 ### 0. 前提条件
 
 - [0.1 Neovim のバージョンと起動](https://github.com/konabuta/dotfiles/wiki/0.1-Neovim-のバージョンと起動)
