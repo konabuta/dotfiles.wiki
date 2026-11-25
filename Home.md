@@ -1,1 +1,18 @@
 Welcome to the dotfiles wiki!
+
+## Neovim の日本語チュートリアル
+
+### 0. 前提条件
+
+- [0.1 Neovim のバージョンと起動](https://github.com/konabuta/dotfiles/wiki/0.1-Neovim-のバージョンと起動)
+- [0.2 CLI ツールの確認](https://github.com/konabuta/dotfiles/wiki/0.2-CLI-ツールの確認)
+- [0.3 ターミナルのフォント](https://github.com/konabuta/dotfiles/wiki/0.3-ターミナルのフォント)
+- [0.4 Neovim 設定の Git 管理](https://github.com/konabuta/dotfiles/wiki/0.4-Neovim-設定の-Git-管理)
+
+### 1. 基本設定
+
+- [1.1 設定ファイルの構成と読み込み順](https://github.com/konabuta/dotfiles/wiki/1.1-設定ファイルの構成と読み込み順)
+- [1.2 Leader キーと基本操作](https://github.com/konabuta/dotfiles/wiki/1.2-Leader-キーと基本操作)
+- [1.3 バッファの見た目](https://github.com/konabuta/dotfiles/wiki/1.3-バッファの見た目)
+- [1.4 検索・ファイルを開く・Undo](https://github.com/konabuta/dotfiles/wiki/1.4-検索・ファイルを開く・Undo)
+- [1.5 Neovim のウィンドウ分割と折りたたみ](https://github.com/konabuta/dotfiles/wiki/1.5-Neovim-のウィンドウ分割と折りたたみ)
