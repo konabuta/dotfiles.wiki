@@ -1,2 +1,0 @@
-wiki for dotfiles!
-
