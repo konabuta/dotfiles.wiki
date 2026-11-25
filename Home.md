@@ -20,3 +20,4 @@ Welcome to the dotfiles wiki!
 - [1.5 Neovim のウィンドウ分割と折りたたみ](https://github.com/konabuta/dotfiles/wiki/1.5-Neovim-のウィンドウ分割と折りたたみ)
 - [1.6 メッセージとコマンドライン](https://github.com/konabuta/dotfiles/wiki/1.6-メッセージとコマンドライン)
 - [1.7 コピーした行と操作中のウィンドウ](https://github.com/konabuta/dotfiles/wiki/1.7-コピーした行と操作中のウィンドウ)
+- [1.8 旅程と持ち物をキーマップで編集する](https://github.com/konabuta/dotfiles/wiki/1.8-旅程と持ち物をキーマップで編集する)
