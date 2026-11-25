@@ -16,3 +16,4 @@ Welcome to the dotfiles wiki!
 - [1.3 バッファの見た目](https://github.com/konabuta/dotfiles/wiki/1.3-バッファの見た目)
 - [1.4 検索・ファイルを開く・Undo](https://github.com/konabuta/dotfiles/wiki/1.4-検索・ファイルを開く・Undo)
 - [1.5 Neovim のウィンドウ分割と折りたたみ](https://github.com/konabuta/dotfiles/wiki/1.5-Neovim-のウィンドウ分割と折りたたみ)
+- [1.6 メッセージとコマンドライン](https://github.com/konabuta/dotfiles/wiki/1.6-メッセージとコマンドライン)
