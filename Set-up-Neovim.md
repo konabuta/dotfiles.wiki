@@ -128,3 +128,6 @@
 - solarized-osaka, `vivid` style, **transparent** background.
   - The terminal's bulr show though, and the palette matches the Ghostty theme.
 
+### 2.2 Icons
+- mini.icon, also mocking nvim-web-devicons.
+  - One icon source for every plugin.
