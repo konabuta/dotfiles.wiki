@@ -124,6 +124,7 @@
 
 
 ## 2. look & feel
+### 2.1 Colorscheme
 - solarized-osaka, `vivid` style, **transparent** background.
   - The terminal's bulr show though, and the palette matches the Ghostty theme.
 
