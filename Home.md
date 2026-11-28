@@ -22,3 +22,8 @@ Welcome to the dotfiles wiki!
 - [1.7 コピーした行と操作中のウィンドウ](https://github.com/konabuta/dotfiles/wiki/1.7-コピーした行と操作中のウィンドウ)
 - [1.8 旅程と持ち物をキーマップで編集する](https://github.com/konabuta/dotfiles/wiki/1.8-旅程と持ち物をキーマップで編集する)
 - [1.9 非表示のバッファを整理する](https://github.com/konabuta/dotfiles/wiki/1.9-非表示のバッファを整理する)
+
+### 2. 見た目
+
+- [2.1 配色を切り替えてコードを読む](https://github.com/konabuta/dotfiles/wiki/2.1-配色を切り替えてコードを読む)
+- [2.2 アイコンで練習ファイルを見分ける](https://github.com/konabuta/dotfiles/wiki/2.2-アイコンで練習ファイルを見分ける)
