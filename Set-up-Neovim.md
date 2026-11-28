@@ -122,3 +122,8 @@
 ### 1.9 Close hidden buffers
 - `<leader>bd' closes every hidden buffer, except unsaved ones.
 
+
+## 2. look & feel
+- solarized-osaka, `vivid` style, **transparent** background.
+  - The terminal's bulr show though, and the palette matches the Ghostty theme.
+
