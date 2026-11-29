@@ -28,3 +28,6 @@ Welcome to the dotfiles wiki!
 - [2.1 配色を切り替えてコードを読む](https://github.com/konabuta/dotfiles/wiki/2.1-配色を切り替えてコードを読む)
 - [2.2 アイコンで練習ファイルを見分ける](https://github.com/konabuta/dotfiles/wiki/2.2-アイコンで練習ファイルを見分ける)
 - [2.3 タブのファイル名と未保存マークを読む](https://github.com/konabuta/dotfiles/wiki/2.3-タブのファイル名と未保存マークを読む)
+- [2.4 ステータスラインで編集中の状態を読む](https://github.com/konabuta/dotfiles/wiki/2.4-ステータスラインで編集中の状態を読む)
+- [2.5 分割ウィンドウのラベルを読む](https://github.com/konabuta/dotfiles/wiki/2.5-分割ウィンドウのラベルを読む)
+- [2.6 単語をたどって通知を見る](https://github.com/konabuta/dotfiles/wiki/2.6-単語をたどって通知を見る)
