@@ -161,6 +161,11 @@
   - With a single global statusline, each split still needs to say which file it holds.
 - The tag hides when the cursor reaches it line.
   
-
+### 2.6 Snacks
+- snacks.nvim provides notifier, indent guides, statuscolumn, and word highlighting.
+  - I'll turn on more of it in later steps, like this picker and the lazygit intergration.
+- Words: the word under the cursor is highlighted everywhere. `]]` / `[[` jump between occurrences.
+- Smooth scroll is **off**.
+  - Scrolling should feel instant.
 
 
