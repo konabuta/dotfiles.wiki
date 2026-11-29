@@ -156,6 +156,10 @@
 - The result would look like: https://res.cloudinary.com/zenn/image/fetch/s--OFBImn2F--/c_limit%2Cf_auto%2Cfl_progressive%2Cq_auto%2Cw_1200/https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/2026/11/image-1.png?_a=BACMTiAE
 
 
+### 2.5 Window Labels
+- incline.nvim shows a filename tag with an icon in the top-right corner of each window, plus `[+]` when unsaved.
+  - With a single global statusline, each split still needs to say which file it holds.
+- The tag hides when the cursor reaches it line.
   
 
 
