@@ -31,3 +31,12 @@ Welcome to the dotfiles wiki!
 - [2.4 ステータスラインで編集中の状態を読む](https://github.com/konabuta/dotfiles/wiki/2.4-ステータスラインで編集中の状態を読む)
 - [2.5 分割ウィンドウのラベルを読む](https://github.com/konabuta/dotfiles/wiki/2.5-分割ウィンドウのラベルを読む)
 - [2.6 単語をたどって通知を見る](https://github.com/konabuta/dotfiles/wiki/2.6-単語をたどって通知を見る)
+
+### 3. ファイルの検索と整理
+
+- [3.1 Picker で旅程とメモを探す](https://github.com/konabuta/dotfiles/wiki/3.1-Picker-で旅程とメモを探す)
+- [3.2 Oil で練習用ファイルを整理する](https://github.com/konabuta/dotfiles/wiki/3.2-Oil-で練習用ファイルを整理する)
+
+### 4. 構文
+
+- [4.1 Tree-sitter でコードを読み、インデントを揃える](https://github.com/konabuta/dotfiles/wiki/4.1-Tree-sitter-でコードを読みインデントを揃える)
