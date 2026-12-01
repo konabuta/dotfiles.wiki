@@ -218,3 +218,8 @@
   - Formatters: prettier, prettierd, oxfmt, stylua, shfmt
 - nvim-lspconfig supplies defaults. Servers are turned on with `vim.lsp.enable`: eslint, oxlint, lua_ls, cssls, vtsls, tailwindcss, rust_analyzer.
 - Every server gets file-rename support (`didRename`/`willRename`)
+
+### 5.2 Diagnostics look
+- Underlined, not update while typing, sorted by severity.
+- Inline text: `● message`, with the source only when there are several.
+- Gutter icons come from the shared icon set.
