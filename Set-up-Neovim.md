@@ -223,3 +223,14 @@
 - Underlined, not update while typing, sorted by severity.
 - Inline text: `● message`, with the source only when there are several.
 - Gutter icons come from the shared icon set.
+
+### 5.3 Per-server settings
+- Per-server settings live in `after/lsp/<name>.lua`.
+  - Neovim 0.12 merges these automatically, so there's no setup boilerplace.
+- vtsls:
+  - Uses the workspace TypeScript and updates improts on file move.
+  - Server-side fuzzy mathching and function-call completion.
+  - Inlay hints are short: no variable types, **30** characters max.
+- lua_l: knows the Neovim runtime, shows param-type hints, silences a few noisy checks.
+- cssls: ignores empty rules.
+- oxlint: starts with `oxlint --lsp`.
