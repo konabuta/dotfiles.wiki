@@ -197,6 +197,7 @@
 | `q` | Closes oil || 
 
 
+## 4. Syntax
 ### 4.1 Treesitter
 - nvim-treesitter, main branch.
 - Ensure 38 parsers: astro, bash, c, cmake, cpp, css, diff, fish, gitignore, go, grephql, html, http, java, javascript, jsdoc, json, lua, luadoc, luap, markdown, markdown_inline, php, printf, python, query, regex, rust, scss, sql, svelte, toml, tsx, typescript, vim, vimdoc, xml, yaml.
