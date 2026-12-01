@@ -168,4 +168,17 @@
 - Smooth scroll is **off**.
   - Scrolling should feel instant.
 
+## Navigation
+### 3.1 Picker
+- snacks.nvim picker.
+
+| Keys | Action | Notes |
+| --- | --- | --- |
+| `;f` | Finds files, including hidden ones | Dotfiles like `.github/` and `.env.example` are part of real projects. |
+| `;r` | Live-greps, including hidden files | |
+| `;;` | Reopens the last picker | |
+| `\\` | Lists open buffers | Jumps to a window that already shows the buffer. |
+| `;e` | Lists diagnostics | |
+| `;n` | Shows notification history | |
+| `;h` | Lists git hunks | |
 
