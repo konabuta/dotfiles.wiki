@@ -51,3 +51,20 @@ Welcome to the dotfiles wiki!
 - [5.5 括弧と引用符を補いながら入力する](https://github.com/konabuta/dotfiles/wiki/5.5-括弧と引用符を補いながら入力する)
 - [5.6 保存時に持ち物リストを整形する](https://github.com/konabuta/dotfiles/wiki/5.6-保存時に持ち物リストを整形する)
 - [5.7 定義と参照をたどって名前を変える](https://github.com/konabuta/dotfiles/wiki/5.7-定義と参照をたどって名前を変える)
+
+### 6. Git
+
+- [6.1 しおりの差分をステージして履歴をたどる](https://github.com/konabuta/dotfiles/wiki/6.1-しおりの差分をステージして履歴をたどる)
+- [6.2 変更前の時刻をその場で見比べる](https://github.com/konabuta/dotfiles/wiki/6.2-変更前の時刻をその場で見比べる)
+- [6.3 左右の差分とコミット履歴を読む](https://github.com/konabuta/dotfiles/wiki/6.3-左右の差分とコミット履歴を読む)
+- [6.4 Lazygit から編集していた分割に戻る](https://github.com/konabuta/dotfiles/wiki/6.4-Lazygit-から編集していた分割に戻る)
+- [6.5 レビュー相手に行へのリンクを渡す](https://github.com/konabuta/dotfiles/wiki/6.5-レビュー相手に行へのリンクを渡す)
+
+### 7. Copilot
+
+- [7.1 Copilot で出発前のメモを書く](https://github.com/konabuta/dotfiles/wiki/7.1-Copilot-で出発前のメモを書く)
+
+### 8. エージェントに作業の文脈を渡す
+
+- [8.1 エージェントにコードの位置を伝える](https://github.com/konabuta/dotfiles/wiki/8.1-エージェントにコードの位置を伝える)
+- [8.2 コードとプロジェクト情報を渡す](https://github.com/konabuta/dotfiles/wiki/8.2-コードとプロジェクト情報を渡す)
