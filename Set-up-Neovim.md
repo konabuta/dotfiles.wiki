@@ -346,3 +346,23 @@ The keys work in insert mode:
 | `Alt-Shift-l` | Accepts a line |
 | `Alt-]` / `Alt-[` | Cycle suggestions |
 | `<C-]>` | Dismisses the suggestion |
+
+
+## 8. Agentic coding
+
+### 8.1 Copy paths for agents
+
+| Keys | Action | Notes |
+| --- | --- | --- |
+| `<leader>yf` | Copies the current file's path relative to cwd with `#L<line>` | e.g. `lua/craftzdog/config/options.lua#L12` |
+| `<leader>yp` | Copies the absolute path the same way |  |
+
+- Both show the copied text in a notification.
+  - Pasting the path into an agent's prompt points it at the exact line.
+
+### 8.2 Helper keymaps
+
+| Keys | Action | Notes |
+| --- | --- | --- |
+| `<leader>cc` (visual) | Copies the selection as a Markdown code block with `filename="…"` and `line=…` attributes | The same format Inkdrop uses for code-block attributes. Short language names (`tsx`, `jsx`, `ts`, `js`). |
+| `<leader>j` | Opens the project's `package.json` in a centered **80%** float. `q` or `Esc` closes it. |  |
