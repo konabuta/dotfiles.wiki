@@ -246,3 +246,7 @@
 
 ### 5.5 Pairs
 - mini.pairs with defaults, in insert and command mode.
+
+### 5.6 Formatting
+- conform.nvim formats on save with a **1000ms** timeout, falling back to the LSP.
+- Web file (js, tx, jsx, tsx, json, css, less, html, markdown, mdx, yaml): oxfmt, then prettierd, then prettier, using the first availab.
