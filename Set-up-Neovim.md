@@ -272,3 +272,53 @@
 | `<leader>cR` | Renames the file with import updates | |
 | `<leader>f` | Formats now | |
 | `<leader>cl` | Shows LSP info | |
+
+
+## 6. Git
+### 6.1 Signs and blame
+
+- gitsigns.nvim with defaults.
+
+| Keys | Action | Notes |
+| --- | --- | --- |
+| `<leader>gb` | Blames the line |  |
+| `<leader>gB` | Blames the buffer |  |
+| `<leader>go` | Opens the file as of the commit that last touched the line, in a new tab | Shows the context of an old change without leaving the editor. |
+| `<leader>gs` | Stages the buffer, or unstages it if nothing is left to stage |  |
+| `<leader>gh` | Stages or unstages the hunk |  |
+
+### 6.2 Diff overlay
+- mini.diff from the work (`craftzdog/mini.diff`, branch `feat/grouping`).
+- The fork groups changes into whole hunks, the way `git diff` shows them.
+
+| Keys | Action |
+| --- | --- |
+| `<leader>gd` | Toggles the overlay |
+| `]c` / `[c` | Jump between hunks |
+
+### 6.3 Diff view
+
+- codediff.nvim for side-by-side diffs and history. I use it when my agent makes a lot of changes in the codebase.
+- Explorer: **tree** view, **50** columns wide, opens files as the cursor moves, shows +/- line stats.
+- Compact mode: only changes plus **8** context lines, with folds synced across panes.
+
+| Keys | Action |
+| --- | --- |
+| `<leader>dv` | Toggles the diff view |
+| `<leader>dh` | Shows the current file's history |
+| `<leader>dH` | Shows the repo history |
+
+
+### 6.4 Lazygit
+- `;g` opens lazygit in a float through *snacks.nvim*, with the theme synced and the active border in the WarningMsg color.
+- Pressing `e` on a file closes lazygit and opens the file in the window it was launched from, through `$NVIM` and `nvim --server --remote`.
+  - `;g` remembers the current window. - `e` quits lazygit, focuses that window with `--remote-send`, then opens the file, so the cursor ends up in the file.
+  - Not a new tab and not a nested Neovim. Outside Neovim, it just runs `nvim <file>`.
+  - The edit command is written in fish syntax.
+
+- Lazygit's own config lives in `~/.config/lazygit/config.yml`, outside the Neovim config. *snacks.nvim* loads it together with the synced theme. It holds:
+  - Diffs render with `delta --dark --paging=never --syntax-theme="Solarized (dark)"`.
+  - Mouse events are off and auto-fetch is off.
+  - `C` in the files panel commits with commitizen (`git cz`).
+
+
