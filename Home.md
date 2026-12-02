@@ -40,3 +40,14 @@ Welcome to the dotfiles wiki!
 ### 4. 構文
 
 - [4.1 Tree-sitter でコードを読み、インデントを揃える](https://github.com/konabuta/dotfiles/wiki/4.1-Tree-sitter-でコードを読みインデントを揃える)
+- [4.2 TODO と色コードを見分ける](https://github.com/konabuta/dotfiles/wiki/4.2-TODO-と色コードを見分ける)
+
+### 5. コーディング支援
+
+- [5.1 言語サーバーにつないで定義を読む](https://github.com/konabuta/dotfiles/wiki/5.1-言語サーバーにつないで定義を読む)
+- [5.2 診断で持ち物の型を直す](https://github.com/konabuta/dotfiles/wiki/5.2-診断で持ち物の型を直す)
+- [5.3 TypeScript と Lua の型ヒントを読む](https://github.com/konabuta/dotfiles/wiki/5.3-TypeScript-と-Lua-の型ヒントを読む)
+- [5.4 補完で持ち物の表示を追加する](https://github.com/konabuta/dotfiles/wiki/5.4-補完で持ち物の表示を追加する)
+- [5.5 括弧と引用符を補いながら入力する](https://github.com/konabuta/dotfiles/wiki/5.5-括弧と引用符を補いながら入力する)
+- [5.6 保存時に持ち物リストを整形する](https://github.com/konabuta/dotfiles/wiki/5.6-保存時に持ち物リストを整形する)
+- [5.7 定義と参照をたどって名前を変える](https://github.com/konabuta/dotfiles/wiki/5.7-定義と参照をたどって名前を変える)

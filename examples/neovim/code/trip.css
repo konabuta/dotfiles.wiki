@@ -1,0 +1,13 @@
+/* TODO: Check the harbor palette. */
+/* FIXME: Check contrast on the packing badge. */
+:root {
+  --harbor-blue: #2474a3;
+}
+
+.itinerary {
+  color: var(--harbor-blue);
+  background-color: rgb(224 239 247);
+  border: 1px solid hsl(162deg 54% 36%);
+}
+
+.packing-badge {}
