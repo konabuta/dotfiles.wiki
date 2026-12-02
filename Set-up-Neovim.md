@@ -327,4 +327,22 @@
 
 
 
+## 7. AI
 
+### 7.1 Copilot
+
+copilot.lua with auto-trigger on, enabled in Markdown and help too.
+
+- Notes and docs benefit from suggestions as much as code does.
+- Requires `:Copilot auth` once.
+- On macOS, the terminal needs Option as Alt.
+
+The keys work in insert mode:
+
+| Keys | Action |
+| --- | --- |
+| `<C-l>` | Accepts the suggestion |
+| `Alt-l` | Accepts a word |
+| `Alt-Shift-l` | Accepts a line |
+| `Alt-]` / `Alt-[` | Cycle suggestions |
+| `<C-]>` | Dismisses the suggestion |
