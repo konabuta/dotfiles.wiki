@@ -322,3 +322,9 @@
   - `C` in the files panel commits with commitizen (`git cz`).
 
 
+### 6.5 Link
+- gitlinker.nvim: `:GitLink` copies a GitHub URL fr the current line, or the selected range.
+
+
+
+
