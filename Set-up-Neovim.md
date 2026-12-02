@@ -253,3 +253,22 @@
   - oxfmt runs only when the projec t has an oxfmt config, like `.oxfmtrc.json` or a Vite+ `vite.config.ts`, so projects using prettier keep their own formatter.
 - lua: stylua. sh: shfmt. fish: fish_indent
 - `:ToggleFormatter` turns format-on-save off or back on for the current buffer, with a notification. The command lives in `config/commands.lua`.
+
+
+### 5.7 LSP keymaps
+| Keys | Action | Notes |
+| --- | --- | --- |
+| `gd` | Goes to the definition | Through the picker, like `gD`, `gy`, and `gr`. |
+| `gD` | Goes to the declaration | |
+| `gy` | Goes to the type definition | |
+| `gr` | Lists references | |
+| `gI` | Goes to the source definition in TypeScript, the implementation in other languages | Skips the `.d.ts` to reach the real code. |
+| `;c` | Lists incoming calls | |
+| `K` | Shows hover docs | |
+| `gK` / `<C-k>` (insert) | Show signature help | |
+| `<C-j>` | Jumps to the next diagnostic with a float | |
+| `<leader>ca` | Shows code actions | |
+| `<leader>cr` | Renames the symbol | |
+| `<leader>cR` | Renames the file with import updates | |
+| `<leader>f` | Formats now | |
+| `<leader>cl` | Shows LSP info | |
