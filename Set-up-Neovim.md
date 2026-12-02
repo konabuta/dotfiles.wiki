@@ -249,4 +249,7 @@
 
 ### 5.6 Formatting
 - conform.nvim formats on save with a **1000ms** timeout, falling back to the LSP.
-- Web file (js, tx, jsx, tsx, json, css, less, html, markdown, mdx, yaml): oxfmt, then prettierd, then prettier, using the first availab.
+- Web file (js, tx, jsx, tsx, json, css, less, html, markdown, mdx, yaml): oxfmt, then prettierd, then prettier, using the first available.
+  - oxfmt runs only when the projec t has an oxfmt config, like `.oxfmtrc.json` or a Vite+ `vite.config.ts`, so projects using prettier keep their own formatter.
+- lua: stylua. sh: shfmt. fish: fish_indent
+- `:ToggleFormatter` turns format-on-save off or back on for the current buffer, with a notification. The command lives in `config/commands.lua`.
