@@ -19,6 +19,7 @@
 - Node.js + npm: _Mason_ installs most language servers through npm.
 - `ripgrep` and `fd`: Back the text search and the file finder. 
 - `lazygit` and `git-delta`: The git UI and its diff renderer.
+- ImageMagick provides `magick`, which Snacks uses to convert images for preview. The dotfiles Brewfile includes it. To install it on its own, run `brew install imagemagick`.
 
 ### 0.3 Font
 
@@ -196,6 +197,12 @@
 | `h` | Goes to the parent directory||
 | `q` | Closes oil || 
 
+**Preview a file in Oil**
+
+Press `sf` in normal mode and use `j` or `k` to move between files. The preview follows the cursor.
+
+- On a PNG, JPEG, or WebP file, Snacks draws the image inside the preview pane. On iTerm2 3.7, the configuration sends image data directly using the Kitty graphics protocol.
+- On a Markdown file, `render-markdown.nvim` formats headings and tables in the preview pane. Open the file with `Enter` to edit it with the same formatting. Use `:RenderMarkdown toggle` to switch between the formatted view and the source.
 
 ## 4. Syntax
 ### 4.1 Treesitter
@@ -318,6 +325,7 @@
 
 - Lazygit's own config lives in `~/.config/lazygit/config.yml`, outside the Neovim config. *snacks.nvim* loads it together with the synced theme. It holds:
   - Diffs render with `delta --dark --paging=never --syntax-theme="Solarized (dark)"`.
+  - `gui.sidePanelWidth: 0.25` gives the left panel a quarter of the window width, leaving more room for the diff.
   - Mouse events are off and auto-fetch is off.
   - `C` in the files panel commits with commitizen (`git cz`).
 
