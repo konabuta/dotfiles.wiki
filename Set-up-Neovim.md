@@ -62,7 +62,8 @@
 ### 1.3 Look of the buffer
 
 - **Hybrid** line numbers: `number` + `relativenumber` **on**, so the cursor line shows its real number.
-- `cursorline` **on**. No wrap, `scrolloff` **10**, `slidecrolloff` **8**.
+- `cursorline` **on**, `scrolloff` **10**, `sidescrolloff` **8**.
+- Line wrapping is off by default. For Markdown (`markdown`), plain text (`text`), and Git commit messages (`gitcommit`), a `FileType` autocmd in `lua/config/autocmds.lua` enables `wrap`, `linebreak`, and `breakindent`. Long lines wrap to the window width at word boundaries where possible, and continuation lines keep the original indentation.
 - `signcolumn` **always on**.
   - Text doesn't jump when git or diagnostic marks appear.
   - `cmdheight` **0** and one global statuline (`laststatus` **3**).
@@ -202,7 +203,7 @@
 Press `sf` in normal mode and use `j` or `k` to move between files. The preview follows the cursor.
 
 - On a PNG, JPEG, or WebP file, Snacks draws the image inside the preview pane. On iTerm2 3.7, the configuration sends image data directly using the Kitty graphics protocol.
-- On a Markdown file, `render-markdown.nvim` formats headings and tables in the preview pane. Open the file with `Enter` to edit it with the same formatting. Use `:RenderMarkdown toggle` to switch between the formatted view and the source.
+- On a Markdown file, `render-markdown.nvim` formats headings and tables in the preview pane. Long Markdown lines wrap to the pane width with the same indentation as in the editor. Open the file with `Enter` to edit it with the same formatting. Use `:RenderMarkdown toggle` to switch between the formatted view and the source.
 
 ## 4. Syntax
 ### 4.1 Treesitter
